@@ -55,29 +55,30 @@ Membuat game object Tap Area yang mencakup semua area yang dapat di tap oleh pla
 Dengan menggunakan Tap Area maka player dapat tap dimana saja asal didalam Tap Area tersebut.
 ## 3.3. Auto Collect Gold
 Player akan mendapatkan gold secara otomatis tanpa perlu tap koin setiap detik. Jumlah gold yang didapatkan per detik adalah 10% dari output gold normal (dengan tap koin)
-3.3.1. Implementation 1 – Game Manager
+### 3.3.1. Implementation 1 – Game Manager
 Game manager akan mengeksekusi fungsi auto-collect setiap detik. Dalam fungsi tersebut dapat berisi menghitung jumlah gold yang didapat lalu tambahkan ke property total gold pada game manager
-3.3.2. Selected Implementation
+### 3.3.2. Selected Implementation
 Selected Implementation 1 yaitu game manager karena belum ada solusi lain
-3.4. Save data local
+## 3.4. Save data local
 Load data dari storage local.
-3.4.1. Implementation 1 – playerPrefs
+### 3.4.1. Implementation 1 – playerPrefs
 Load data menggunakan PlayerPrefs. Data yang akan di load dalam bentuk JSON, maka kita perlu konversi ke class UserProgressData. Jika tidak didapatkan key datanya, maka perlu dibuatkan key baru dan load permainan baru.
-3.4.2. Selected Implementation
+### 3.4.2. Selected Implementation
 Selected Implementation 1 yaitu playerPrefs karena lebih cepat pengerjaannya dan sudah didukung oleh Unity.
-3.5. save data cloud
+## 3.5. save data cloud
 Load data dari storage cloud
-3.5.1. Implementation 1 – FireBase
+## 3.5.1. Implementation 1 – FireBase
 Dapatkan cloud storage-nya terlebih dahulu. Kemudian dapatkan datanya dalam bentuk JSON. Lalu konversi data JSON tersebut ke class UserProgressData. Jika berhasil mendapatkan file JSON, maka load scene permainannya. Jika tidak berhasil mendapatkan file JSON, maka load game dari local storage.
-3.5.2. Selected Implementation
+### 3.5.2. Selected Implementation
 Selected Implementation 1 yaitu firebase karena belum ada solusi lain
-4. Technical Design
-4.1. Class Diagram
+# 4. Technical Design
+## 4.1. Class Diagram
  
-4.2. Activity Diagram
+## 4.2. Activity Diagram
  
-5. Administrative Data
-5.1. Firebase
-5. Other Notes
+# 5. Administrative Data
+## 5.1. Firebase
+
+# 6. Other Notes
 Modul ini digunakan untuk mengimplementasikan game Incremental Tugas Studi independent Agate
 
