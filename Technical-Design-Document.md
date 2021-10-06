@@ -78,6 +78,8 @@ Selected Implementation 1 yaitu firebase karena belum ada solusi lain
 # 4. Technical Design
 ## 4.1. Class Diagram
 ![](https://github.com/tekadabdul12/IncrementalGame-FirbaseEdition/blob/main/wiki_image/diagram%20class.png)
+
+![](https://github.com/tekadabdul12/IncrementalGame-FirbaseEdition/blob/main/wiki_image/class%20diagram%20x1.jpg)
 ## 4.2. Activity Diagram
  
 # 5. Administrative Data
