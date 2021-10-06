@@ -1,4 +1,4 @@
-Incremental Game
+# Incremental Game
 # Content version history
 ```
    Time         ver       author               Changes
