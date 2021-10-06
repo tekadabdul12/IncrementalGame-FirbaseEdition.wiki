@@ -2,8 +2,8 @@
 # Content version history
 ```
    Time         ver       author               Changes
- 05-10-2021     0.0       yolanda          Initial Document
- 05-10-2021     0.1       yolanda          Penambahan Document
+ 08-09-2021     0.1       Tekad          Initial Document
+ 03-10-2021     0.2       Tekad          Penambahan save local data dan save cloud dengan firebase
 ```
 
 # 1. Introduction
