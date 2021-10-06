@@ -1,8 +1,10 @@
 Incremental Game
 # Content version history
+```
    Time         ver       author               Changes
  05-10-2021     0.0       yolanda          Initial Document
  05-10-2021     0.1       yolanda          Penambahan Document
+```
 
 # 1. Introduction
 Incremental Game, atau bisa disebut juga Game Clicker, adalah video game yang game playnya terdiri dari pemain yang melakukan tindakan sederhana seperti mengklik layar berulang kali, bahkan mengklik menjadi tidak perlu di beberapa titik, karena game tersebut dimainkan sendiri, termasuk saat pemain tidak ada, maka game ini disebut idle.
