@@ -11,5 +11,5 @@ Pada game ini akan diimplementasikan fitur-fitur berikut: • Klik/tap untuk men
   
 ` Time         ver       author               Changes
  05-10-2021     0.0       yolanda          Initial Document
- 05-10-2021     0.1       yolanda          Penambahan Document`
+` 05-10-2021     0.1       yolanda          Penambahan Document
 
