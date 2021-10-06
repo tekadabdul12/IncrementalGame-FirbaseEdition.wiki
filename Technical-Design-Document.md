@@ -3,13 +3,16 @@ Incremental Game
    Time         ver       author               Changes
  05-10-2021     0.0       yolanda          Initial Document
  05-10-2021     0.1       yolanda          Penambahan Document
-Table of Content
+
 # 1. Introduction
 Incremental Game, atau bisa disebut juga Game Clicker, adalah video game yang game playnya terdiri dari pemain yang melakukan tindakan sederhana seperti mengklik layar berulang kali, bahkan mengklik menjadi tidak perlu di beberapa titik, karena game tersebut dimainkan sendiri, termasuk saat pemain tidak ada, maka game ini disebut idle.
+
 ## 1.1. Purpose & Objective
 Incremental ditargetkan untuk pemain casual agar dapat dimainkan di sela-sela aktifitas para pemain. Target utama dalam game ini adalah untuk mendapatkan coin sebanyak-banyaknya dengan cara mengklik/tap dengan menggunakan dan mengupgrade kemampuan yang tersedia.
+
 ## 1.2. Project Scope
 Pada game ini akan diimplementasikan fitur-fitur berikut: • Klik/tap untuk menambah gold (Tap to collect gold) • Menambah gold secara otomatis sesuai modifiernya ( Auto Collect Gold) • Membuka dan mengupgrade kemampuan pemain (Unlock Resource) • Membuat penyimpanan cloud dan local
+
 # 2. Technical Overview
 2.1. Target System Requirements
 •	Platform/OS: Android 4.1 API level 16
@@ -21,10 +24,14 @@ prog     Java SDK    JDK & JRE 8
 prog     Firebase        -            
 ## 2.3. Engines & Middleware
 Game ini akan dibuat menggunakan Unity2D game engine dan Database yang digunakan menggunakan Firebase.
+
 ## 2.4. File Format
+```
 Type     Extension        Description            
 Asset     .png       asset gambar untuk game          
-Code      .cv          code C# untuk game             
+Code      .cv          code C# untuk game     
+```
+        
 ## 2.5. Technical Code
 ### 2.5.1. Technical specification
 ```
@@ -32,20 +39,21 @@ Type                     Description
 Platform                Android Mobile                 
 Programming language         C# 
 ```
-3. Technical Feature
-3.1. Unlock Resource
+
+# 3. Technical Feature
+## 3.1. Unlock Resource
 Ketika koin yang dimiliki player sudah cukup atau lebih besar daripada harga resource yang belum dibuka, maka player dapat membuka (unlock) resource tersebut.
-3.1.1. Implementation 1 – Active/Deadactive Game Object
+### 3.1.1. Implementation 1 – Active/Deadactive Game Object
 Setiap resource unlock cost merupakan game object sehingga ketika game object tersebut active maka resource yang mewakili game object resource unlock cost tersebut akan ter-unlock.
-3.1.2. Selected Implementation
+### 3.1.2. Selected Implementation
 Fitur unlock resource akan menggunakan implementasi 1 karena lebih mudah dalam pengerjaannya
-3.2. Tap to Collect Gold
+## 3.2. Tap to Collect Gold
 Player dapat men-tap gambar koin pada layar untuk mendapatkan gold. Banyaknya gold yang didapat setiap tap adalah total output gold setiap resource yang sudah ter-unlock.
-3.2.1. Implementation 1 – Tap Area
+### 3.2.1. Implementation 1 – Tap Area
 Membuat game object Tap Area yang mencakup semua area yang dapat di tap oleh player untuk mendapatkan gold.
-3.2.2. Selected Implementation
+### 3.2.2. Selected Implementation
 Dengan menggunakan Tap Area maka player dapat tap dimana saja asal didalam Tap Area tersebut.
-3.3. Auto Collect Gold
+## 3.3. Auto Collect Gold
 Player akan mendapatkan gold secara otomatis tanpa perlu tap koin setiap detik. Jumlah gold yang didapatkan per detik adalah 10% dari output gold normal (dengan tap koin)
 3.3.1. Implementation 1 – Game Manager
 Game manager akan mengeksekusi fungsi auto-collect setiap detik. Dalam fungsi tersebut dapat berisi menghitung jumlah gold yang didapat lalu tambahkan ke property total gold pada game manager
