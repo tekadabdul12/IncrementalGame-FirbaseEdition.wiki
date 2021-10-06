@@ -77,7 +77,7 @@ Dapatkan cloud storage-nya terlebih dahulu. Kemudian dapatkan datanya dalam bent
 Selected Implementation 1 yaitu firebase karena belum ada solusi lain
 # 4. Technical Design
 ## 4.1. Class Diagram
- 
+ ![Class Diagram](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/cffc1416-1f5f-4bc3-8606-7a740b565f8e/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211006%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211006T154548Z&X-Amz-Expires=86400&X-Amz-Signature=cd054a39f07698cf61f762c419cfc12f345c140d604a661389fe96e12a8cc110&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
 ## 4.2. Activity Diagram
  
 # 5. Administrative Data
