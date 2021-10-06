@@ -77,7 +77,7 @@ Dapatkan cloud storage-nya terlebih dahulu. Kemudian dapatkan datanya dalam bent
 Selected Implementation 1 yaitu firebase karena belum ada solusi lain
 # 4. Technical Design
 ## 4.1. Class Diagram
-![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/09953f8c-f22d-46c4-a5b2-ad1b812675c4/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211006%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211006T155425Z&X-Amz-Expires=86400&X-Amz-Signature=d026f166d7694ab5082bf851c946ae3aca0844b8dcc2fc5435acfc9eab5c8338&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+![](https://github.com/tekadabdul12/IncrementalGame-FirbaseEdition/blob/main/wiki_image/diagram%20class.png)
 ## 4.2. Activity Diagram
  
 # 5. Administrative Data
