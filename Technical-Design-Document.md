@@ -14,14 +14,16 @@ Incremental ditargetkan untuk pemain casual agar dapat dimainkan di sela-sela ak
 Pada game ini akan diimplementasikan fitur-fitur berikut: • Klik/tap untuk menambah gold (Tap to collect gold) • Menambah gold secara otomatis sesuai modifiernya ( Auto Collect Gold) • Membuka dan mengupgrade kemampuan pemain (Unlock Resource) • Membuat penyimpanan cloud dan local
 
 # 2. Technical Overview
-2.1. Target System Requirements
+## 2.1. Target System Requirements
 •	Platform/OS: Android 4.1 API level 16
 •	RAM: 512MB
 ## 2.2. Tools Used
+```
 Users      tool          use            
 prog     Unity       2018.3.3f1          
 prog     Java SDK    JDK & JRE 8             
-prog     Firebase        -            
+prog     Firebase        -       
+```     
 ## 2.3. Engines & Middleware
 Game ini akan dibuat menggunakan Unity2D game engine dan Database yang digunakan menggunakan Firebase.
 
