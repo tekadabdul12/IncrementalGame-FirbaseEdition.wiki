@@ -9,7 +9,7 @@ Incremental ditargetkan untuk pemain casual agar dapat dimainkan di sela-sela ak
 Pada game ini akan diimplementasikan fitur-fitur berikut: • Klik/tap untuk menambah gold (Tap to collect gold) • Menambah gold secara otomatis sesuai modifiernya ( Auto Collect Gold) • Membuka dan mengupgrade kemampuan pemain (Unlock Resource) • Membuat penyimpanan cloud dan local
 
   
-` Time         ver       author               Changes`
+` Time         ver       author               Changes
  05-10-2021     0.0       yolanda          Initial Document
- 05-10-2021     0.1       yolanda          Penambahan Document
+ 05-10-2021     0.1       yolanda          Penambahan Document`
 
